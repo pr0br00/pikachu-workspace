@@ -1,0 +1,33 @@
+{
+  "risk_management": {
+    "risk_per_trade_pct": 1.5,
+    "max_positions": 5,
+    "max_daily_loss_pct": 5.0
+  },
+  "execution": {
+    "engine": "evclaw",
+    "dry_run_mode": true,
+    "log_all_decisions": true,
+    "min_trade_size_usd": 10.0,
+    "max_trade_size_usd": 50.0,
+    "portfolio_size_usd": 200.0
+  },
+  "time_management": {
+    "default_hold_minutes": 30,
+    "fade_long_hold_minutes": 30,
+    "short_hold_minutes": 60,
+    "max_conviction_hold_minutes": 60,
+    "check_expiry_interval": 180,
+    "comment": "Time limits: FADE_LONG=30min, STANDARD_SHORT=1h, MAX_CONVICTION=1h"
+  },
+  "signal_source": {
+    "provider": "evplus_ai",
+    "endpoint": "ai.evplus.ai/trades",
+    "poll_interval_seconds": 30,
+    "timeout_seconds": 10
+  },
+  "assets": {
+    "never_fade_long": ["BTC", "FOGO"],
+    "tier1_short_assets": ["ETH", "SOL", "BTC", "SUI", "ONDO", "CC", "RESOLV"]
+  }
+}

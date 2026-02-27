@@ -1,0 +1,29 @@
+# Contrarian-Hybrid Signal System Requirements
+# Minimal dependencies for maximum stability
+
+# Core Python standard library modules (no installation needed):
+# - sqlite3
+# - json  
+# - time
+# - datetime
+# - subprocess
+# - signal
+# - logging
+# - http.server
+# - socketserver
+
+# No external dependencies required for core functionality
+# This is intentional for maximum stability and minimal attack surface
+
+# Optional dependencies for future enhancements:
+# requests>=2.28.0          # For REST API calls
+# numpy>=1.24.0             # For mathematical operations  
+# pandas>=1.5.0             # For data analysis
+# websocket-client>=1.4.0   # For WebSocket connections
+# python-dotenv>=1.0.0      # For environment variable management
+
+# Development dependencies (not required for production):
+# pytest>=7.0.0             # For testing
+# black>=22.0.0             # For code formatting
+# flake8>=5.0.0             # For code linting
+# mypy>=1.0.0               # For type checking
